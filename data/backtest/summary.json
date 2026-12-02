@@ -1,154 +1,154 @@
 {
- "run": "2026-11-12",
+ "run": "2026-12-02",
  "rules_version": "v2",
  "window": [
-  "2014-12-12",
-  "2026-11-10"
+  "2015-01-02",
+  "2026-12-01"
  ],
  "data": {
   "membership": "fja05680/sp500 (S&P 500 Historical Components & Changes.csv)",
   "dividend_adjusted": true,
-  "stocks_with_prices": 474
+  "stocks_with_prices": 475
  },
  "v2_book_30_70": {
   "full": {
-   "cagr_pct": 15.15,
-   "vol_pct": 17.97,
-   "sharpe": 0.875,
-   "sortino": 1.087,
-   "max_dd_pct": -32.94,
-   "calmar": 0.46,
-   "beta": 1.0,
-   "alpha_pct": 1.48
+   "cagr_pct": 14.75,
+   "vol_pct": 18.03,
+   "sharpe": 0.854,
+   "sortino": 1.057,
+   "max_dd_pct": -33.02,
+   "calmar": 0.447,
+   "beta": 0.99,
+   "alpha_pct": 1.51
   },
   "since_2022": {
-   "cagr_pct": 13.23,
-   "vol_pct": 17.66,
-   "sharpe": 0.792,
-   "sortino": 1.107,
-   "max_dd_pct": -23.81,
-   "calmar": 0.556,
+   "cagr_pct": 12.57,
+   "vol_pct": 17.73,
+   "sharpe": 0.757,
+   "sortino": 1.053,
+   "max_dd_pct": -23.8,
+   "calmar": 0.528,
    "beta": 0.97,
-   "alpha_pct": 2.14
+   "alpha_pct": 2.03
   },
   "last_12m": {
-   "cagr_pct": 15.58,
-   "vol_pct": 16.53,
-   "sharpe": 0.959,
-   "sortino": 1.456,
-   "max_dd_pct": -9.88,
-   "calmar": 1.576,
-   "beta": 1.12,
-   "alpha_pct": 2.79
+   "cagr_pct": 14.46,
+   "vol_pct": 16.9,
+   "sharpe": 0.884,
+   "sortino": 1.309,
+   "max_dd_pct": -13.29,
+   "calmar": 1.088,
+   "beta": 1.04,
+   "alpha_pct": 3.94
   }
  },
  "v2_swing_alone": {
   "full": {
-   "cagr_pct": 17.87,
+   "cagr_pct": 17.55,
    "vol_pct": 22.35,
-   "sharpe": 0.848,
-   "sortino": 1.138,
-   "max_dd_pct": -31.36,
-   "calmar": 0.57,
-   "beta": 0.99,
-   "alpha_pct": 4.84
+   "sharpe": 0.836,
+   "sortino": 1.112,
+   "max_dd_pct": -31.73,
+   "calmar": 0.553,
+   "beta": 0.98,
+   "alpha_pct": 4.98
   },
   "since_2022": {
-   "cagr_pct": 16.55,
-   "vol_pct": 23.09,
-   "sharpe": 0.779,
-   "sortino": 1.145,
-   "max_dd_pct": -25.29,
-   "calmar": 0.654,
-   "beta": 0.92,
-   "alpha_pct": 6.84
+   "cagr_pct": 15.55,
+   "vol_pct": 22.93,
+   "sharpe": 0.745,
+   "sortino": 1.083,
+   "max_dd_pct": -26.59,
+   "calmar": 0.585,
+   "beta": 0.9,
+   "alpha_pct": 6.55
   },
   "last_12m": {
    "cagr_pct": 22.73,
-   "vol_pct": 28.02,
-   "sharpe": 0.87,
-   "sortino": 1.395,
-   "max_dd_pct": -24.68,
-   "calmar": 0.921,
-   "beta": 1.41,
-   "alpha_pct": 8.04
+   "vol_pct": 27.06,
+   "sharpe": 0.892,
+   "sortino": 1.378,
+   "max_dd_pct": -26.59,
+   "calmar": 0.855,
+   "beta": 1.14,
+   "alpha_pct": 12.09
   },
-  "trades": 627,
-  "win_rate_pct": 49.1,
-  "avg_trade_pct": 3.71
+  "trades": 620,
+  "win_rate_pct": 48.7,
+  "avg_trade_pct": 3.82
  },
  "v1": {
   "full": {
-   "cagr_pct": 9.42,
-   "vol_pct": 19.21,
-   "sharpe": 0.565,
-   "sortino": 0.733,
-   "max_dd_pct": -37.38,
-   "calmar": 0.252,
-   "beta": 0.87,
-   "alpha_pct": -1.61
+   "cagr_pct": 9.01,
+   "vol_pct": 19.17,
+   "sharpe": 0.546,
+   "sortino": 0.71,
+   "max_dd_pct": -36.88,
+   "calmar": 0.244,
+   "beta": 0.86,
+   "alpha_pct": -1.56
   },
   "since_2022": {
-   "cagr_pct": 4.62,
-   "vol_pct": 17.94,
-   "sharpe": 0.342,
-   "sortino": 0.484,
+   "cagr_pct": 4.49,
+   "vol_pct": 17.98,
+   "sharpe": 0.334,
+   "sortino": 0.475,
    "max_dd_pct": -27.0,
-   "calmar": 0.171,
-   "beta": 0.73,
-   "alpha_pct": -2.74
+   "calmar": 0.166,
+   "beta": 0.72,
+   "alpha_pct": -2.47
   },
   "last_12m": {
-   "cagr_pct": 6.01,
-   "vol_pct": 18.39,
-   "sharpe": 0.409,
-   "sortino": 0.606,
-   "max_dd_pct": -12.66,
-   "calmar": 0.475,
-   "beta": 0.9,
-   "alpha_pct": -2.96
+   "cagr_pct": 7.15,
+   "vol_pct": 18.4,
+   "sharpe": 0.467,
+   "sortino": 0.71,
+   "max_dd_pct": -14.23,
+   "calmar": 0.502,
+   "beta": 0.78,
+   "alpha_pct": 0.39
   },
-  "trades": 741,
-  "win_rate_pct": 39.4,
-  "avg_trade_pct": 1.57
+  "trades": 748,
+  "win_rate_pct": 39.7,
+  "avg_trade_pct": 1.64
  },
  "spy": {
   "full": {
-   "cagr_pct": 13.61,
-   "vol_pct": 17.54,
-   "sharpe": 0.816,
-   "sortino": 1.0,
+   "cagr_pct": 13.2,
+   "vol_pct": 17.62,
+   "sharpe": 0.792,
+   "sortino": 0.972,
    "max_dd_pct": -33.72,
-   "calmar": 0.404,
+   "calmar": 0.392,
    "beta": 1.0,
-   "alpha_pct": -0.0
+   "alpha_pct": 0.0
   },
   "since_2022": {
-   "cagr_pct": 11.23,
-   "vol_pct": 17.37,
-   "sharpe": 0.7,
-   "sortino": 0.962,
+   "cagr_pct": 10.76,
+   "vol_pct": 17.56,
+   "sharpe": 0.67,
+   "sortino": 0.924,
    "max_dd_pct": -24.5,
-   "calmar": 0.458,
+   "calmar": 0.439,
    "beta": 1.0,
    "alpha_pct": 0.0
   },
   "last_12m": {
-   "cagr_pct": 11.28,
-   "vol_pct": 13.67,
-   "sharpe": 0.85,
-   "sortino": 1.168,
-   "max_dd_pct": -8.88,
-   "calmar": 1.27,
+   "cagr_pct": 9.85,
+   "vol_pct": 15.02,
+   "sharpe": 0.701,
+   "sortino": 0.967,
+   "max_dd_pct": -11.46,
+   "calmar": 0.86,
    "beta": 1.0,
-   "alpha_pct": 0.0
+   "alpha_pct": -0.0
   }
  },
  "neighbourhood": {
   "variants": 36,
-  "v2_rank_by_full_blend_sharpe": 3,
-  "share_of_variants_whose_30_70_beats_spy_full_sharpe_pct": 55.6,
-  "median_blend_full_sharpe": 0.821
+  "v2_rank_by_full_blend_sharpe": 1,
+  "share_of_variants_whose_30_70_beats_spy_full_sharpe_pct": 61.1,
+  "median_blend_full_sharpe": 0.796
  },
  "caveats": [
   "about 15% of past index members lack Yahoo history (mostly acquired): optimistic",

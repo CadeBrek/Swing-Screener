@@ -1,12 +1,12 @@
- "tickers_in_index": 654,
- "with_prices": 474,
- "start": "2013-11-12",
- "end": "2026-11-10"
+ "tickers_in_index": 653,
+ "with_prices": 475,
+ "start": "2013-12-02",
+ "end": "2026-12-01"
 } fja05680/sp500 (S&P 500 Historical Components & Changes.csv)
-[     0s] fja05680/sp500 (S&P 500 Historical Components & Changes.csv); 474 stocks with prices; dividend-adjusted: True
-[    13s] 623 weekly screens scored (2014-12-12 .. 2026-11-09)
-[    40s] v2 and v1 run
-[   124s] 36-variant neighbourhood run
+[     0s] fja05680/sp500 (S&P 500 Historical Components & Changes.csv); 475 stocks with prices; dividend-adjusted: True
+[    12s] 623 weekly screens scored (2015-01-02 .. 2026-11-30)
+[    37s] v2 and v1 run
+[   113s] 36-variant neighbourhood run
 findfont: Font family 'Arial' not found.
 findfont: Font family 'Arial' not found.
 findfont: Font family 'Arial' not found.
@@ -140,76 +140,76 @@ findfont: Font family 'Arial' not found.
 findfont: Font family 'Arial' not found.
 findfont: Font family 'Arial' not found.
 findfont: Font family 'Arial' not found.
-[   130s] done
+[   119s] done
 {
  "v2_book_30_70": {
   "full": {
-   "cagr_pct": 15.15,
-   "vol_pct": 17.97,
-   "sharpe": 0.875,
-   "sortino": 1.087,
-   "max_dd_pct": -32.94,
-   "calmar": 0.46,
-   "beta": 1.0,
-   "alpha_pct": 1.48
+   "cagr_pct": 14.75,
+   "vol_pct": 18.03,
+   "sharpe": 0.854,
+   "sortino": 1.057,
+   "max_dd_pct": -33.02,
+   "calmar": 0.447,
+   "beta": 0.99,
+   "alpha_pct": 1.51
   },
   "since_2022": {
-   "cagr_pct": 13.23,
-   "vol_pct": 17.66,
-   "sharpe": 0.792,
-   "sortino": 1.107,
-   "max_dd_pct": -23.81,
-   "calmar": 0.556,
+   "cagr_pct": 12.57,
+   "vol_pct": 17.73,
+   "sharpe": 0.757,
+   "sortino": 1.053,
+   "max_dd_pct": -23.8,
+   "calmar": 0.528,
    "beta": 0.97,
-   "alpha_pct": 2.14
+   "alpha_pct": 2.03
   },
   "last_12m": {
-   "cagr_pct": 15.58,
-   "vol_pct": 16.53,
-   "sharpe": 0.959,
-   "sortino": 1.456,
-   "max_dd_pct": -9.88,
-   "calmar": 1.576,
-   "beta": 1.12,
-   "alpha_pct": 2.79
+   "cagr_pct": 14.46,
+   "vol_pct": 16.9,
+   "sharpe": 0.884,
+   "sortino": 1.309,
+   "max_dd_pct": -13.29,
+   "calmar": 1.088,
+   "beta": 1.04,
+   "alpha_pct": 3.94
   }
  },
  "spy": {
   "full": {
-   "cagr_pct": 13.61,
-   "vol_pct": 17.54,
-   "sharpe": 0.816,
-   "sortino": 1.0,
+   "cagr_pct": 13.2,
+   "vol_pct": 17.62,
+   "sharpe": 0.792,
+   "sortino": 0.972,
    "max_dd_pct": -33.72,
-   "calmar": 0.404,
+   "calmar": 0.392,
    "beta": 1.0,
-   "alpha_pct": -0.0
+   "alpha_pct": 0.0
   },
   "since_2022": {
-   "cagr_pct": 11.23,
-   "vol_pct": 17.37,
-   "sharpe": 0.7,
-   "sortino": 0.962,
+   "cagr_pct": 10.76,
+   "vol_pct": 17.56,
+   "sharpe": 0.67,
+   "sortino": 0.924,
    "max_dd_pct": -24.5,
-   "calmar": 0.458,
+   "calmar": 0.439,
    "beta": 1.0,
    "alpha_pct": 0.0
   },
   "last_12m": {
-   "cagr_pct": 11.28,
-   "vol_pct": 13.67,
-   "sharpe": 0.85,
-   "sortino": 1.168,
-   "max_dd_pct": -8.88,
-   "calmar": 1.27,
+   "cagr_pct": 9.85,
+   "vol_pct": 15.02,
+   "sharpe": 0.701,
+   "sortino": 0.967,
+   "max_dd_pct": -11.46,
+   "calmar": 0.86,
    "beta": 1.0,
-   "alpha_pct": 0.0
+   "alpha_pct": -0.0
   }
  },
  "neighbourhood": {
   "variants": 36,
-  "v2_rank_by_full_blend_sharpe": 3,
-  "share_of_variants_whose_30_70_beats_spy_full_sharpe_pct": 55.6,
-  "median_blend_full_sharpe": 0.821
+  "v2_rank_by_full_blend_sharpe": 1,
+  "share_of_variants_whose_30_70_beats_spy_full_sharpe_pct": 61.1,
+  "median_blend_full_sharpe": 0.796
  }
 }

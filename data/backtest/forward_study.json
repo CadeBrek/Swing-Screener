@@ -4,78 +4,78 @@
    "label": "v2 finalists",
    "n": 4947,
    "weeks": 619,
-   "avg_excess_pct": 0.36,
-   "beat_spy_pct": 50.8
+   "avg_excess_pct": 0.33,
+   "beat_spy_pct": 50.7
   },
   {
    "label": "Passed v2 gates, not picked",
-   "n": 7557,
+   "n": 7544,
    "weeks": 617,
-   "avg_excess_pct": 0.22,
-   "beat_spy_pct": 49.7
+   "avg_excess_pct": 0.2,
+   "beat_spy_pct": 49.6
   },
   {
    "label": "Strength 60-79 (passed v1, not v2)",
-   "n": 10299,
+   "n": 10298,
    "weeks": 616,
-   "avg_excess_pct": -0.08,
-   "beat_spy_pct": 48.9
+   "avg_excess_pct": -0.07,
+   "beat_spy_pct": 49.0
   },
   {
    "label": "Failed the trend gates",
-   "n": 26278,
+   "n": 26324,
    "weeks": 619,
    "avg_excess_pct": 0.09,
    "beat_spy_pct": 49.4
   },
   {
    "label": "Passers, strength 80-89",
-   "n": 5794,
+   "n": 5788,
    "weeks": 619,
-   "avg_excess_pct": 0.05,
+   "avg_excess_pct": 0.06,
    "beat_spy_pct": 49.4
   },
   {
    "label": "Passers, strength 90-100",
-   "n": 6710,
+   "n": 6703,
    "weeks": 619,
-   "avg_excess_pct": 0.47,
-   "beat_spy_pct": 50.7
+   "avg_excess_pct": 0.42,
+   "beat_spy_pct": 50.6
   },
   {
    "label": "Passers < 5% above the 50-day",
-   "n": 7048,
+   "n": 7047,
    "weeks": 618,
-   "avg_excess_pct": 0.2,
+   "avg_excess_pct": 0.17,
    "beat_spy_pct": 50.0
   },
   {
    "label": "Passers 5-12% above the 50-day",
-   "n": 3908,
+   "n": 3901,
    "weeks": 592,
-   "avg_excess_pct": 0.31,
+   "avg_excess_pct": 0.29,
    "beat_spy_pct": 51.0
   },
   {
    "label": "Passers > 12% above the 50-day",
-   "n": 1548,
+   "n": 1543,
    "weeks": 431,
-   "avg_excess_pct": 0.58,
-   "beat_spy_pct": 48.3
+   "avg_excess_pct": 0.54,
+   "beat_spy_pct": 48.1
   },
   {
    "label": "Finalists ranked 1-4",
    "n": 2476,
    "weeks": 619,
-   "avg_excess_pct": 0.49,
-   "beat_spy_pct": 51.5
+   "avg_excess_pct": 0.46,
+   "beat_spy_pct": 51.4
   },
   {
    "label": "Finalists ranked 5-8",
    "n": 2471,
    "weeks": 618,
-   "avg_excess_pct": 0.24,
-   "beat_spy_pct": 50.1
+   "avg_excess_pct": 0.21,
+   "beat_spy_pct": 50.0
   }
  ],
  "13w": [
@@ -83,78 +83,78 @@
    "label": "v2 finalists",
    "n": 4875,
    "weeks": 610,
-   "avg_excess_pct": 1.27,
-   "beat_spy_pct": 47.9
+   "avg_excess_pct": 1.23,
+   "beat_spy_pct": 47.8
   },
   {
    "label": "Passed v2 gates, not picked",
-   "n": 7446,
+   "n": 7441,
    "weeks": 608,
-   "avg_excess_pct": 0.59,
-   "beat_spy_pct": 47.6
-  },
-  {
-   "label": "Strength 60-79 (passed v1, not v2)",
-   "n": 10136,
-   "weeks": 607,
-   "avg_excess_pct": -0.12,
-   "beat_spy_pct": 48.7
-  },
-  {
-   "label": "Failed the trend gates",
-   "n": 25932,
-   "weeks": 610,
-   "avg_excess_pct": -0.04,
-   "beat_spy_pct": 48.3
-  },
-  {
-   "label": "Passers, strength 80-89",
-   "n": 5708,
-   "weeks": 610,
-   "avg_excess_pct": 0.1,
+   "avg_excess_pct": 0.53,
    "beat_spy_pct": 47.5
   },
   {
-   "label": "Passers, strength 90-100",
-   "n": 6613,
+   "label": "Strength 60-79 (passed v1, not v2)",
+   "n": 10142,
+   "weeks": 607,
+   "avg_excess_pct": -0.11,
+   "beat_spy_pct": 48.9
+  },
+  {
+   "label": "Failed the trend gates",
+   "n": 25947,
    "weeks": 610,
-   "avg_excess_pct": 1.51,
-   "beat_spy_pct": 47.9
+   "avg_excess_pct": -0.02,
+   "beat_spy_pct": 48.4
+  },
+  {
+   "label": "Passers, strength 80-89",
+   "n": 5705,
+   "weeks": 610,
+   "avg_excess_pct": 0.09,
+   "beat_spy_pct": 47.4
+  },
+  {
+   "label": "Passers, strength 90-100",
+   "n": 6611,
+   "weeks": 610,
+   "avg_excess_pct": 1.43,
+   "beat_spy_pct": 47.7
   },
   {
    "label": "Passers < 5% above the 50-day",
-   "n": 6952,
+   "n": 6958,
    "weeks": 609,
-   "avg_excess_pct": 0.24,
-   "beat_spy_pct": 45.9
+   "avg_excess_pct": 0.19,
+   "beat_spy_pct": 45.8
   },
   {
    "label": "Passers 5-12% above the 50-day",
-   "n": 3849,
+   "n": 3841,
    "weeks": 583,
-   "avg_excess_pct": 0.75,
-   "beat_spy_pct": 49.9
+   "avg_excess_pct": 0.7,
+   "beat_spy_pct": 49.6
   },
   {
    "label": "Passers > 12% above the 50-day",
-   "n": 1520,
+   "n": 1517,
    "weeks": 422,
-   "avg_excess_pct": 3.92,
+   "avg_excess_pct": 3.93,
    "beat_spy_pct": 50.8
   },
   {
    "label": "Finalists ranked 1-4",
    "n": 2440,
    "weeks": 610,
-   "avg_excess_pct": 1.7,
-   "beat_spy_pct": 50.0
+   "avg_excess_pct": 1.63,
+   "beat_spy_pct": 49.8
   },
   {
    "label": "Finalists ranked 5-8",
    "n": 2435,
    "weeks": 609,
-   "avg_excess_pct": 0.85,
-   "beat_spy_pct": 45.8
+   "avg_excess_pct": 0.83,
+   "beat_spy_pct": 45.7
   }
  ],
  "note": "stock-weeks overlap, so effective samples are smaller than n; compare rows with each other"
