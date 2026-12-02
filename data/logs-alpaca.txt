@@ -1,8 +1,8 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "source": "Alpaca options snapshots (indicative feed)",
  "errors": [],
- "avg_model_vs_market_pct": 1.2,
- "avg_abs_model_gap_pct": 9.2,
+ "avg_model_vs_market_pct": 3.6,
+ "avg_abs_model_gap_pct": 6.8,
  "status": "6 of 6 calls priced"
 }
