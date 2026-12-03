@@ -1,6 +1,9 @@
+
+1 Failed download:
+['RTX']: OperationalError('database is locked')
 {
- "date": "2026-12-02",
- "data_date": "2026-12-02",
+ "date": "2026-12-03",
+ "data_date": "2026-12-03",
  "market_open": true,
  "data_current": true,
  "finalists_run": "2026-12-01",
