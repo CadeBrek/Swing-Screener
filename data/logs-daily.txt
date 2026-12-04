@@ -1,13 +1,15 @@
-
-1 Failed download:
-['RTX']: OperationalError('database is locked')
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "data_date": "2026-12-03",
  "market_open": true,
- "data_current": true,
+ "data_current": false,
  "finalists_run": "2026-12-01",
  "missing": [],
- "errors": [],
- "ok": true
+ "errors": [
+  "attempt 1: Yahoo's latest bar is 2026-12-03, not today; retrying",
+  "attempt 2: Yahoo's latest bar is 2026-12-03, not today; retrying",
+  "attempt 3: Yahoo's latest bar is 2026-12-03, not today; retrying",
+  "attempt 4: Yahoo's latest bar is 2026-12-03, not today; retrying"
+ ],
+ "ok": false
 }
