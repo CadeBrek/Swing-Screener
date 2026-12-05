@@ -1,15 +1,13 @@
+
+1 Failed download:
+['NVDA']: OperationalError('database is locked')
 {
  "date": "2026-12-04",
- "data_date": "2026-12-03",
+ "data_date": "2026-12-04",
  "market_open": true,
- "data_current": false,
+ "data_current": true,
  "finalists_run": "2026-12-01",
  "missing": [],
- "errors": [
-  "attempt 1: Yahoo's latest bar is 2026-12-03, not today; retrying",
-  "attempt 2: Yahoo's latest bar is 2026-12-03, not today; retrying",
-  "attempt 3: Yahoo's latest bar is 2026-12-03, not today; retrying",
-  "attempt 4: Yahoo's latest bar is 2026-12-03, not today; retrying"
- ],
- "ok": false
+ "errors": [],
+ "ok": true
 }

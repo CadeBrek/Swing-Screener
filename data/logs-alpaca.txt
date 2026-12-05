@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "source": "Alpaca options snapshots (indicative feed)",
  "errors": [],
- "avg_model_vs_market_pct": 1.3,
- "avg_abs_model_gap_pct": 5.0,
+ "avg_model_vs_market_pct": -0.5,
+ "avg_abs_model_gap_pct": 6.9,
  "status": "6 of 6 calls priced"
 }
