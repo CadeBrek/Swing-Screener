@@ -1,18 +1,18 @@
 
 1 Failed download:
-['COST']: OperationalError('database is locked')
+['BX']: OperationalError('database is locked')
 {
- "date": "2026-12-08",
- "data_date": "2026-12-07",
+ "date": "2026-12-09",
+ "data_date": "2026-12-08",
  "market_open": true,
  "data_current": false,
- "finalists_run": "2026-12-01",
+ "finalists_run": "2026-12-08",
  "missing": [],
  "errors": [
-  "attempt 1: Yahoo's latest bar is 2026-12-07, not today; retrying",
-  "attempt 2: Yahoo's latest bar is 2026-12-07, not today; retrying",
-  "attempt 3: Yahoo's latest bar is 2026-12-07, not today; retrying",
-  "attempt 4: Yahoo's latest bar is 2026-12-07, not today; retrying"
+  "attempt 1: Yahoo's latest bar is 2026-12-08, not today; retrying",
+  "attempt 2: Yahoo's latest bar is 2026-12-08, not today; retrying",
+  "attempt 3: Yahoo's latest bar is 2026-12-08, not today; retrying",
+  "attempt 4: Yahoo's latest bar is 2026-12-08, not today; retrying"
  ],
  "ok": false
 }
