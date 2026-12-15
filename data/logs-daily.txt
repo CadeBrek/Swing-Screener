@@ -1,10 +1,10 @@
 {
- "date": "2026-12-12",
- "data_date": "2026-12-11",
- "market_open": false,
- "data_current": false,
+ "date": "2026-12-15",
+ "data_date": "2026-12-15",
+ "market_open": true,
+ "data_current": true,
  "finalists_run": "2026-12-08",
  "missing": [],
  "errors": [],
- "ok": false
+ "ok": true
 }
