@@ -1,10 +1,15 @@
 {
- "date": "2026-12-15",
- "data_date": "2026-12-15",
+ "date": "2026-12-16",
+ "data_date": "2026-12-14",
  "market_open": true,
- "data_current": true,
- "finalists_run": "2026-12-08",
+ "data_current": false,
+ "finalists_run": "2026-12-15",
  "missing": [],
- "errors": [],
- "ok": true
+ "errors": [
+  "attempt 1: Yahoo's latest bar is 2026-12-14, not today; retrying",
+  "attempt 2: Yahoo's latest bar is 2026-12-14, not today; retrying",
+  "attempt 3: Yahoo's latest bar is 2026-12-14, not today; retrying",
+  "attempt 4: Yahoo's latest bar is 2026-12-14, not today; retrying"
+ ],
+ "ok": false
 }
