@@ -1,43 +1,43 @@
 [
  {
   "metric": "S&P 500 (SPY) 3-month",
-  "value": -8.22,
+  "value": -5.43,
   "unit": "%",
   "read": ""
  },
  {
   "metric": "S&P 500 (SPY) 6-month",
-  "value": -7.91,
+  "value": -2.04,
   "unit": "%",
   "read": ""
  },
  {
   "metric": "VIX",
-  "value": 25.06,
+  "value": 17.0,
   "unit": "",
   "read": ""
  },
  {
   "metric": "Momentum factor vs S&P, 3-month",
-  "value": -7.59,
+  "value": -9.42,
   "unit": "%",
   "read": ""
  },
  {
   "metric": "Small caps vs S&P, 3-month",
-  "value": 0.99,
+  "value": 1.37,
   "unit": "%",
   "read": ""
  },
  {
   "metric": "10-year Treasury yield",
-  "value": 4.86,
+  "value": 5.01,
   "unit": "%",
   "read": ""
  },
  {
   "metric": "WTI crude",
-  "value": 76.33,
+  "value": 81.55,
   "unit": "$",
   "read": ""
  }

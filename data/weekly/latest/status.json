@@ -1,27 +1,27 @@
 {
- "run": "2026-12-15",
- "data_date": "2026-12-15",
+ "run": "2026-12-21",
+ "data_date": "2026-12-21",
  "rules_version": "v2",
  "source": "Yahoo Finance (yfinance) + SEC EDGAR",
  "universe": 100,
  "passing": 22,
  "finalists": 8,
  "regime_extra": {
-  "spy_1m": -7.85,
-  "spy_1y": 2.12,
-  "vix_1m_change": 29.84,
-  "wti_ytd": 32.9,
-  "spy_price": 695.16
+  "spy_1m": 6.04,
+  "spy_1y": 7.48,
+  "vix_1m_change": -52.63,
+  "wti_ytd": 42.0,
+  "spy_price": 731.48
  },
  "errors": [
   "AMGN insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+  "ADP insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+  "TMO insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+  "CME insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
   "MA insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
   "V insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
-  "LLY insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
-  "ADP insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
-  "PG insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
-  "CME insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
-  "DIS insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json"
+  "BRK-B insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+  "PG insiders: HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json"
  ],
  "ok": true
 }
