@@ -1,11 +1,16 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "data_date": "2026-12-21",
  "market_open": true,
- "data_current": true,
- "finalists_run": "2026-12-15",
+ "data_current": false,
+ "finalists_run": "2026-12-21",
  "missing": [],
- "errors": [],
+ "errors": [
+  "attempt 1: Yahoo's latest bar is 2026-12-21, not today; retrying",
+  "attempt 2: Yahoo's latest bar is 2026-12-21, not today; retrying",
+  "attempt 3: Yahoo's latest bar is 2026-12-21, not today; retrying",
+  "attempt 4: Yahoo's latest bar is 2026-12-21, not today; retrying"
+ ],
  "change_1d": {
   "AAPL": 1.26,
   "ABBV": 0.76,
@@ -112,5 +117,5 @@
   "WMT": -0.1,
   "XOM": 1.03
  },
- "ok": true
+ "ok": false
 }
