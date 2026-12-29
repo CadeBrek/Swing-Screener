@@ -1,17 +1,17 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-28",
  "source": "OpenBB (Federal Reserve; FRED when a key is set)",
  "treasury_yields_pct": {
-  "month_3": 4.42,
-  "year_2": 4.81,
-  "year_10": 4.98,
-  "year_30": 5.37
+  "month_3": 4.46,
+  "year_2": 4.85,
+  "year_10": 5.04,
+  "year_30": 5.43
  },
- "yields_as_of": "2026-12-18",
- "spread_2s10s_pct": 0.17,
- "spread_3m10y_pct": 0.56,
+ "yields_as_of": "2026-12-24",
+ "spread_2s10s_pct": 0.19,
+ "spread_3m10y_pct": 0.58,
  "curve_read": "normal (10y above 3m)",
- "ten_year_change_1y_pct": 0.86,
+ "ten_year_change_1y_pct": 0.89,
  "fed_funds_effective_pct": 4.14,
  "fred": "not set up (add a free FRED key as the GitHub secret FRED_API_KEY for CPI, unemployment, credit spreads)",
  "errors": []
